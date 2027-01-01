@@ -1,27 +1,33 @@
-Design engineer with over 15 years of experience building productivity software across web, macOS, and iOS.
+Design Engineer in The Hague. I've spent over 15 years designing and building productivity software for web, Mac and iPhone.
 
-I work at the intersection of design and engineering: architecture, UI systems, design details and shipping product. Currently at [Beside](https://beside.com/) building cross-platform AI applications in SwiftUI, React, Electron, and Rust. Previously led the design system and technical rewrite at [Kosmik](https://kosmik.app), and built the core Web Capture feature at [Beam](https://github.com/beamlegacy/beam).
+Now at [Beside](https://beside.com/). In a team of two engineers I built its Mac app in SwiftUI, and I built the data layer that connects a shared Rust core to the SwiftUI, React and Electron apps. Before that I was founding designer at [Kosmik](https://kosmik.app), and built Point and Shoot, the web capture in [Beam](https://github.com/beamlegacy/beam).
 
-## What I work on
+## Selected work
 
-- **Cross-platform product engineering**: Shipping apps for desktop and mobile with Swift, SwiftUI, React, Rust and more
-- **Designing Productivity Tools**: Crafting user experiences down to the details with quality and speed
-- **Design systems**: Building component libraries, establishing standards, and maintaining consistency across products
-- **Developer tools**: Native macOS utilities and productivity apps, mostly in SwiftUI
-- **AI interfaces**: Live transcription, agentic meeting capture, conversational UI
+- **[PuzzleBox](https://apps.apple.com/app/id6835240064)**: A calm jigsaw app for iPhone and iPad, made with Victoria Douka-Doukopoulou ([case study](https://stefkors.com/work/puzzlebox/))
+- **[Beside](https://stefkors.com/work/beside/)**: AI receptionist and meeting recorder, with live transcription, call notes and chat
+- **[Kosmik](https://stefkors.com/work/kosmik/)**: Visual research canvas, redesigned and rewritten from a JavaScript canvas to React
+- **[Beam](https://stefkors.com/work/beam/)**: Mac browser with a note editor, and Point and Shoot, its web capture
 
-## Selected projects
+## Apps and open source
 
-- **[Commitment](https://github.com/StefKors/Commitment)**: Native macOS Git client, 100% SwiftUI
-- **[GitLab Widget](https://github.com/StefKors/GitLab)**: Menu bar app for GitLab merge requests, CI status, and review tracking
-- **[Affability](https://github.com/StefKors/Affability)**: Screen color picker to SwiftUI color code on your clipboard
-- **[Statement](https://github.com/StefKors/Statement)**: macOS image editor with LUT filter support
+- **[Launch](https://github.com/StefKors/Launch)**: Spotlight-style launcher for macOS, in SwiftUI and Rust
+- **[Commitment](https://github.com/StefKors/Commitment)**: Native macOS Git client in SwiftUI, a work in progress
+- **[Merger](https://github.com/StefKors/GitLab)**: Your GitHub pull requests and GitLab merge requests in the Mac menu bar
+- **[Dordle](https://apps.apple.com/app/id6793576415)**: A Dutch word game with a new word every day
+- **[Pápia](https://github.com/StefKors/Pa-pia)**: Finds the word from a few letters, its meaning or its sound
+- **[Collect](https://github.com/StefKors/Collect)**: Point and Shoot for the whole Mac desktop
+- **[FadeMask](https://github.com/StefKors/FadeMask)**: Eased edge fades for SwiftUI and UIKit
+- **[PopupWindow](https://github.com/StefKors/PopupWindow)**: Screen-aware popup windows for SwiftUI and AppKit
+- **[Affability](https://github.com/StefKors/Affability)**: Pick a color on your screen and get the Swift code
+- **[Statement](https://github.com/StefKors/Statement)**: A small photo editor with film-style filters
 
 ## Stack
 
-Swift · SwiftUI · TypeScript · React · Rust · CSS · HTML · Node.js · Astro · Electron · Tauri · WebKit
+Swift · SwiftUI · AppKit · WebKit · TypeScript · React · Rust · Go · Electron · Astro
 
 ## More
+
 🔗 [stefkors.com](https://stefkors.com/) · [LinkedIn](https://www.linkedin.com/in/stefkors/) · [email](mailto:stef.kors@gmail.com)
 
 ## Beam
