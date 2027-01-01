@@ -29,9 +29,3 @@ Swift · SwiftUI · AppKit · WebKit · TypeScript · React · Rust · Go · Ele
 ## More
 
 🔗 [stefkors.com](https://stefkors.com/) · [LinkedIn](https://www.linkedin.com/in/stefkors/) · [email](mailto:stef.kors@gmail.com)
-
-## Beam
-https://github.com/StefKors/StefKors/assets/11800807/64b57298-22d7-433a-bc59-11b865360e5e
-
-## Commitment
-https://github.com/StefKors/StefKors/assets/11800807/de0436e9-869f-470a-b8a0-983efe1a85b0
